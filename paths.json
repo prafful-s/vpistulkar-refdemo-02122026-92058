@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/en:/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/en/:/en/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/fr/:/fr/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/fr:/fr",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/es/:/es/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/es:/es",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/ja/:/ja/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/ja:/ja",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/de/:/de/",
-    "/content/696f3e84bf795426d5d1d8e7/language-masters/de:/de",
-    "/content/696f3e84bf795426d5d1d8e7/configuration:/.helix/config.json",
-    "/content/696f3e84bf795426d5d1d8e7/metadata:/metadata.json",
-    "/content/696f3e84bf795426d5d1d8e7/redirects:/redirects.json",
-    "/content/696f3e84bf795426d5d1d8e7/placeholders:/placeholders.json"
+    "/content/vpistulkar/referencedem-20261202-145052/language-masters/en:/",
+    "/content/vpistulkar/referencedem-20261202-145052/language-masters/en/:/en/",
+    "/content/vpistulkar/referencedem-20261202-145052/language-masters/fr/:/fr/",
+    "/content/vpistulkar/referencedem-20261202-145052/language-masters/fr:/fr",
+    "/content/vpistulkar/referencedem-20261202-145052/language-masters/es/:/es/",
+    "/content/vpistulkar/referencedem-20261202-145052/language-masters/es:/es",
+    "/content/vpistulkar/referencedem-20261202-145052/language-masters/ja/:/ja/",
+    "/content/vpistulkar/referencedem-20261202-145052/language-masters/ja:/ja",
+    "/content/vpistulkar/referencedem-20261202-145052/language-masters/de/:/de/",
+    "/content/vpistulkar/referencedem-20261202-145052/language-masters/de:/de",
+    "/content/vpistulkar/referencedem-20261202-145052/configuration:/.helix/config.json",
+    "/content/vpistulkar/referencedem-20261202-145052/metadata:/metadata.json",
+    "/content/vpistulkar/referencedem-20261202-145052/redirects:/redirects.json",
+    "/content/vpistulkar/referencedem-20261202-145052/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/696f3e84bf795426d5d1d8e7/",
-    "/content/dam/696f3e84bf795426d5d1d8e7/"
+    "/content/vpistulkar/referencedem-20261202-145052/",
+    "/content/dam/vpistulkar/referencedem-20261202-145052/"
   ]
 }
